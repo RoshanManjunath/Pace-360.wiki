@@ -45,7 +45,7 @@ Virtual reality is an artificial environment that is created with software and p
 * Plus, VR development right now is expensive. Also, VR still hasn’t discovered how the population, who will adopt the platform
 
 
-_***Projects in developed countries***_
+**Projects in developed countries**
 
 *Visualization Laboratory: (virtual reality research)*
 In the United Kingdom, the government is beginning to use virtual reality to test out scenarios involving next generation transportation technologies. The visualization laboratory is basically a research facility, where a 20-foot omnidirectional treadmill called an omnideck6 is set up for participants to walk, run, crawl and jump around virtual environment together with an oculus rift. Researchers can then gather data on how people react to things like driverless cars at an intersection
