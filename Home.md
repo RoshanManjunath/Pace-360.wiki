@@ -20,6 +20,50 @@ Video:
 
 [[https://drive.google.com/open?id=1tVpaiPmbJRvTEhz1X9F9gaeqa3Zy00Cu]]
 
+**Video transcript:**
+
+_**Interview with Francis:**_
+
+Roshan: Are you an international student?
+
+Francis: Yes
+
+Roshan: Where are you from?
+
+Francis: China
+
+Roshan: Did you ever felt like doing a Campus tour before deciding to attend pace?
+
+Francis: Yes. Very Much. I had admits from 3 to 4 universities within US. 
+I really wished if i would have got the chance to take campus tours of these universities. 
+But as an international students we dont have that liberty as we need visa to enter into US 
+and that we get once we decide from which university we want to pursue our studies. 
+
+Roshan: I can understand you as i am also an international student.
+
+Roshan: What if i say we have found a solution?
+
+Francis: What is that!?
+
+Roshan: what would you do if you get the chance to experience the university campuses while sitting china?
+
+Francis: I would love that.
+
+Roshan: We are developing an Virtual Reality App which allows international students to experience Pace campuses and take a tour of pace library, labs etc.
+
+Francis: That's really cool!!
+
+Francis: Can I see the demo?
+
+Roshan: Sure. Once the app is ready, we will be the first to see the demo!
+
+Francis: Great!
+
+Roshan: Thanks for your time.
+
+Francis: All the best!
+
+
 
 **Video Pitch of an Idea:** 
 
