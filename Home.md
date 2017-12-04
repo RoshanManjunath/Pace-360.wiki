@@ -1,4 +1,4 @@
-**Welcome to the Pace-360 wiki!**
+# **Welcome to the Pace-360 wiki!**
 
 **Problem we are solving**:
 
