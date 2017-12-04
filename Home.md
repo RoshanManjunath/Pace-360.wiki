@@ -10,21 +10,15 @@ The solution is to provide the virtual tour of the university campuses and its l
 
 **Interview Results**
 
-Images:
+**Interview with Francis**
 
-[[https://drive.google.com/open?id=1LQ0w5WW39Ie6LY1TuLiVPLn-TI-BrAvo]]
+Francis is pursuing MBA at Pace university. She is from China.
 
-[[https://drive.google.com/open?id=1Ev_-EYXrxbFUINyF4Tsn9t6VELqzp4TB]]
+![Interviews](https://github.com/RoshanManjunath/Pace-360/blob/master/Images/WhatsApp%20Image%202017-11-29%20at%208.57.40%20PM.jpeg)
 
-Video:
+![](https://github.com/RoshanManjunath/Pace-360/blob/master/Images/WhatsApp%20Image%202017-11-29%20at%209.08.00%20PM.jpeg)
 
-[[https://drive.google.com/open?id=1tVpaiPmbJRvTEhz1X9F9gaeqa3Zy00Cu]]
-
-**Video transcript:**
-
-_**Interview with Francis:**_
-
-Roshan: Are you an international student?
+Roshan: Are you an International student?
 
 Francis: Yes
 
@@ -35,13 +29,13 @@ Francis: China
 Roshan: Did you ever felt like doing a Campus tour before deciding to attend pace?
 
 Francis: Yes. Very Much. I had admits from 3 to 4 universities within US. 
-I really wished if i would have got the chance to take campus tours of these universities. 
+I really wished if I would have got the chance to take campus tours of these universities. 
 But as an international students we dont have that liberty as we need visa to enter into US 
 and that we get once we decide from which university we want to pursue our studies. 
 
-Roshan: I can understand you as i am also an international student.
+Roshan: I can understand you as I am also an international student.
 
-Roshan: What if i say we have found a solution?
+Roshan: What if I say we have found a solution?
 
 Francis: What is that!?
 
@@ -62,6 +56,42 @@ Francis: Great!
 Roshan: Thanks for your time.
 
 Francis: All the best!
+
+_Interview Video_
+
+[[https://drive.google.com/open?id=1tVpaiPmbJRvTEhz1X9F9gaeqa3Zy00Cu]]
+
+**Interview with Nikhil**
+
+
+![](https://github.com/RoshanManjunath/Pace-360/blob/master/Images/IMG_20171130_182930752.jpg)
+
+
+Nikhil is pursuing Master's degree in CS at Pace university. He is from India.
+
+Roshan: Have you ever felt the need to take campus tour before deciding to come to pace for pursuing your masters?
+
+Nikhil: Yes. But unfortunetly I couldnt do it since we need visa to enter into US and we would get it once we decide to attend particular university.
+
+Roshan: In order to address this problem, we are developing a 360 video VR app.
+
+Nikhil: Intresting. So international students will be able to experience the Virtual campus tour sitting in their country?
+
+Roshan: Yes. 
+
+Nikhil: This is awesome. This will really help them in their decision to which university they want to attend. 
+
+Roshan: Yea. It gives them the fair idea before they come here.
+
+Nikhil: This is awesome. When can I see the demo?
+
+Roshan: Very soon.
+
+Nikhil: I am looking forward for this.
+
+Roshan: sure. Thanks for your time.
+
+Nikhil: All the best.
 
 
 
@@ -113,12 +143,15 @@ _**Software Requirements**_:
 
 **Persona**
 
-[[https://drive.google.com/open?id=1mFqcIUETKO1Y-HzUfL3x9T7fPu3zbpzC]]
+[Open Persona](https://github.com/RoshanManjunath/Pace-360/blob/master/Images/Persona%20for%20Pace%20360%20VR%20app.pdf)
 
 **Prototype:**
 
-[[https://drive.google.com/open?id=14p8GKtgL7iI4VN7p-eR8tkepFluKVllN]]
+![](https://github.com/RoshanManjunath/Pace-360/blob/master/Images/WhatsApp%20Image%202017-11-29%20at%208.35.31%20PM%20(1).jpeg)
 
+**Final Presentation Draft**
+
+[[https://drive.google.com/open?id=1jK63Vo4GzWJ3IWm5sJWQ6rMI9vDdgOqj]]
 
 **References:**
 
