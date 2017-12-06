@@ -153,6 +153,12 @@ _**Software Requirements**_:
 
 ![](https://github.com/RoshanManjunath/Pace-360/blob/master/Images/Final%20Menu1.png)
 
+Above pic shows Main Menu for PACE 360 VR App.
+Selecting 360 Photos will navigate to 360 Photos gallery.
+Selecting 360 Videos will navigate to 360 Videos gallery.
+Selecting settings will allow user to set Audio controls.
+Clicking on Quit will allow the user to come out of the application.
+
 **Final Presentation Draft**
 
 [[https://drive.google.com/open?id=1jK63Vo4GzWJ3IWm5sJWQ6rMI9vDdgOqj]]
