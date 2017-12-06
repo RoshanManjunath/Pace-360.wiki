@@ -159,6 +159,12 @@ _**Software Requirements**_:
 * Selecting settings will allow user to set Audio controls.
 * Clicking on Quit will allow the user to come out of the application.
 
+**Sample Video Testing:**
+
+![](https://github.com/RoshanManjunath/Pace-360/blob/master/Images/WhatsApp%20Image%202017-12-06%20at%205.42.15%20PM.jpeg)
+
+
+
 **Final Presentation Draft**
 
 [[https://drive.google.com/open?id=1jK63Vo4GzWJ3IWm5sJWQ6rMI9vDdgOqj]]
