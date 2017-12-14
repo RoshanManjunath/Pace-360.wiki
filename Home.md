@@ -164,6 +164,11 @@ _**Software Requirements**_:
 ![](https://github.com/RoshanManjunath/Pace-360/blob/master/Images/WhatsApp%20Image%202017-12-06%20at%205.42.15%20PM.jpeg)
 
 
+**Prototype 2:**
+
+
+![](https://github.com/RoshanManjunath/Pace-360/blob/master/Images/IMG_20171214_134231541.jpg)
+
 
 **Final Presentation Draft**
 
