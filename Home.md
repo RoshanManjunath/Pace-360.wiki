@@ -174,6 +174,8 @@ _**Software Requirements**_:
 
 [[https://drive.google.com/open?id=1jK63Vo4GzWJ3IWm5sJWQ6rMI9vDdgOqj]]
 
+[[https://drive.google.com/open?id=1qzFisWZzvmD_ySV1N2ofz1sTWFX7iTvN]]
+
 **References:**
 
 [[https://www.google.com/amp/s/amp.theguardian.com/technology/2016/nov/10/virtual-reality-guide-headsets-apps-games-vr]]
