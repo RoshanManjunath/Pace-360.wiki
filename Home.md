@@ -174,7 +174,7 @@ _**Software Requirements**_:
 
 [[https://drive.google.com/open?id=1Q7hUDFFHaX1IBnN-kiNvLZsqRmPn24PS]]
 
-Pace 360 Mobile VR App:
+**Pace 360 Mobile VR App:**
 
 [[https://drive.google.com/open?id=1MoWip6lqdQWA_92bpvHVXnVlOYxnfGW9]]
 
