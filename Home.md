@@ -170,13 +170,11 @@ _**Software Requirements**_:
 ![](https://github.com/RoshanManjunath/Pace-360/blob/master/Images/IMG_20171214_134231541.jpg)
 
 
-**Final Presentation Draft**
+**Final Presentation**
 
-[[https://drive.google.com/open?id=1jK63Vo4GzWJ3IWm5sJWQ6rMI9vDdgOqj]]
+[[https://drive.google.com/open?id=1Q7hUDFFHaX1IBnN-kiNvLZsqRmPn24PS]]
 
-[[https://drive.google.com/open?id=1qzFisWZzvmD_ySV1N2ofz1sTWFX7iTvN]]
-
-APK file:
+Pace 360 Mobile VR App:
 
 [[https://drive.google.com/open?id=1MoWip6lqdQWA_92bpvHVXnVlOYxnfGW9]]
 
