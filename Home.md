@@ -49,7 +49,7 @@ Francis: That's really cool!!
 
 Francis: Can I see the demo?
 
-Roshan: Sure. Once the app is ready, we will be the first to see the demo!
+Roshan: Sure. Once the app is ready, you will be the first to see the demo!
 
 Francis: Great!
 
