@@ -26,7 +26,7 @@ Roshan: Where are you from?
 
 Francis: China
 
-Roshan: Did you ever felt like doing a Campus tour before deciding to attend pace?
+Roshan: Did you ever felt like taking a Campus tour before deciding to attend pace?
 
 Francis: Yes. Very Much. I had admits from 3 to 4 universities within US. 
 I really wished if I would have got the chance to take campus tours of these universities. 
